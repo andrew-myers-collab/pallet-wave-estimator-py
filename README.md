@@ -1,5 +1,7 @@
 # Pallet Wave Estimator (Python)
 
+[![ci](https://github.com/andrew-myers-collab/pallet-wave-estimator-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/pallet-wave-estimator-py/actions/workflows/ci.yml)
+
 A warehouse planner needs a fast estimate of how many pallets a wave of orders will fill, before picking starts. This tool reads order lines (order, item, quantity, case size, case weight) and uses the pallet limits to give pallets per order from two models: a cube-only estimate and a layer-based stacking model. It also estimates the truck load and warns about cases that cannot fit. It is a Python port (standard library only) of `pallet-wave-estimator`, which is written in JavaScript. The rules, formulas, rounding, and report text are the same, so you can compare the two.
 
 ## Quick start
