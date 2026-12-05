@@ -1,0 +1,528 @@
+{
+ "cubeAll": {
+  "orders": [
+   {
+    "order": "ACME-1",
+    "lines": 2,
+    "cases": 154,
+    "volumeCm3": 2370000,
+    "weightKg": 420,
+    "pallets": 2,
+    "limit": "volume",
+    "volumeFillPct": 77.5,
+    "weightFillPct": 21
+   },
+   {
+    "order": "ACME-2",
+    "lines": 1,
+    "cases": 200,
+    "volumeCm3": 2400000,
+    "weightKg": 600,
+    "pallets": 2,
+    "limit": "volume",
+    "volumeFillPct": 78.4,
+    "weightFillPct": 30
+   },
+   {
+    "order": "ACME-3",
+    "lines": 1,
+    "cases": 12,
+    "volumeCm3": 720000,
+    "weightKg": 96,
+    "pallets": 1,
+    "limit": "volume",
+    "volumeFillPct": 47.1,
+    "weightFillPct": 9.6
+   }
+  ],
+  "totals": {
+   "orders": 3,
+   "cases": 366,
+   "pallets": 5,
+   "volumeCm3": 5490000,
+   "weightKg": 1116,
+   "volumeFillPct": 71.8,
+   "weightFillPct": 22.3,
+   "pooledPallets": 4,
+   "skippedLines": 0
+  },
+  "warnings": []
+ },
+ "cube": {
+  "orders": [
+   {
+    "order": "ACME-1",
+    "lines": 2,
+    "cases": 154,
+    "volumeCm3": 2370000,
+    "weightKg": 420,
+    "pallets": 2,
+    "limit": "volume",
+    "volumeFillPct": 77.5,
+    "weightFillPct": 21
+   },
+   {
+    "order": "ACME-2",
+    "lines": 1,
+    "cases": 200,
+    "volumeCm3": 2400000,
+    "weightKg": 600,
+    "pallets": 2,
+    "limit": "volume",
+    "volumeFillPct": 78.4,
+    "weightFillPct": 30
+   },
+   {
+    "order": "ACME-3",
+    "lines": 1,
+    "cases": 12,
+    "volumeCm3": 720000,
+    "weightKg": 96,
+    "pallets": 1,
+    "limit": "volume",
+    "volumeFillPct": 47.1,
+    "weightFillPct": 9.6
+   }
+  ],
+  "totals": {
+   "orders": 3,
+   "cases": 366,
+   "pallets": 5,
+   "volumeCm3": 5490000,
+   "weightKg": 1116,
+   "volumeFillPct": 71.8,
+   "weightFillPct": 22.3,
+   "pooledPallets": 4,
+   "skippedLines": 0
+  },
+  "warnings": []
+ },
+ "stack": {
+  "pallets": [
+   {
+    "id": "P1",
+    "layers": [
+     {
+      "order": "ACME-1",
+      "item": "CLN-A",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 45,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-A",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 45,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-A",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 45,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-A",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 45,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-A",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 45,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-A",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 45,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     }
+    ],
+    "orders": [
+     "ACME-1"
+    ],
+    "cases": 54,
+    "heightCm": 150,
+    "weightKg": 270
+   },
+   {
+    "id": "P2",
+    "layers": [
+     {
+      "order": "ACME-1",
+      "item": "CLN-B",
+      "cases": 24,
+      "heightCm": 15,
+      "weightKg": 36,
+      "caseL": 20,
+      "caseW": 25,
+      "alongL": 6,
+      "alongW": 4,
+      "volumeCm3": 180000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-B",
+      "cases": 24,
+      "heightCm": 15,
+      "weightKg": 36,
+      "caseL": 20,
+      "caseW": 25,
+      "alongL": 6,
+      "alongW": 4,
+      "volumeCm3": 180000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-B",
+      "cases": 24,
+      "heightCm": 15,
+      "weightKg": 36,
+      "caseL": 20,
+      "caseW": 25,
+      "alongL": 6,
+      "alongW": 4,
+      "volumeCm3": 180000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-B",
+      "cases": 24,
+      "heightCm": 15,
+      "weightKg": 36,
+      "caseL": 20,
+      "caseW": 25,
+      "alongL": 6,
+      "alongW": 4,
+      "volumeCm3": 180000
+     },
+     {
+      "order": "ACME-1",
+      "item": "CLN-B",
+      "cases": 4,
+      "heightCm": 15,
+      "weightKg": 6,
+      "caseL": 20,
+      "caseW": 25,
+      "alongL": 6,
+      "alongW": 4,
+      "volumeCm3": 30000
+     }
+    ],
+    "orders": [
+     "ACME-1"
+    ],
+    "cases": 100,
+    "heightCm": 75,
+    "weightKg": 150
+   },
+   {
+    "id": "P3",
+    "layers": [
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     }
+    ],
+    "orders": [
+     "ACME-2"
+    ],
+    "cases": 140,
+    "heightCm": 140,
+    "weightKg": 420
+   },
+   {
+    "id": "P4",
+    "layers": [
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     },
+     {
+      "order": "ACME-2",
+      "item": "CLN-C",
+      "cases": 20,
+      "heightCm": 20,
+      "weightKg": 60,
+      "caseL": 30,
+      "caseW": 20,
+      "alongL": 4,
+      "alongW": 5,
+      "volumeCm3": 240000
+     }
+    ],
+    "orders": [
+     "ACME-2"
+    ],
+    "cases": 60,
+    "heightCm": 60,
+    "weightKg": 180
+   },
+   {
+    "id": "P5",
+    "layers": [
+     {
+      "order": "ACME-3",
+      "item": "CLN-D",
+      "cases": 6,
+      "heightCm": 30,
+      "weightKg": 48,
+      "caseL": 40,
+      "caseW": 50,
+      "alongL": 3,
+      "alongW": 2,
+      "volumeCm3": 360000
+     },
+     {
+      "order": "ACME-3",
+      "item": "CLN-D",
+      "cases": 6,
+      "heightCm": 30,
+      "weightKg": 48,
+      "caseL": 40,
+      "caseW": 50,
+      "alongL": 3,
+      "alongW": 2,
+      "volumeCm3": 360000
+     }
+    ],
+    "orders": [
+     "ACME-3"
+    ],
+    "cases": 12,
+    "heightCm": 60,
+    "weightKg": 96
+   }
+  ],
+  "orders": [
+   {
+    "order": "ACME-1",
+    "lines": 2,
+    "cases": 154,
+    "weightKg": 420,
+    "unplacedCases": 0,
+    "pallets": 2
+   },
+   {
+    "order": "ACME-2",
+    "lines": 1,
+    "cases": 200,
+    "weightKg": 600,
+    "unplacedCases": 0,
+    "pallets": 2
+   },
+   {
+    "order": "ACME-3",
+    "lines": 1,
+    "cases": 12,
+    "weightKg": 96,
+    "unplacedCases": 0,
+    "pallets": 1
+   }
+  ],
+  "totals": {
+   "orders": 3,
+   "pallets": 5,
+   "cases": 366,
+   "placedCases": 366,
+   "unplacedCases": 0,
+   "weightKg": 1116,
+   "heightFillPct": 64.7,
+   "weightFillPct": 22.3,
+   "skippedLines": 0,
+   "consolidated": false
+  },
+  "warnings": [],
+  "unplacedLines": [],
+  "limits": {
+   "palletLengthCm": 120,
+   "palletWidthCm": 100,
+   "maxHeightCm": 150,
+   "maxWeightKg": 1000,
+   "orientation": "upright"
+  }
+ },
+ "compare": {
+  "cubePallets": 5,
+  "layerPallets": 5,
+  "difference": 0,
+  "differencePct": 0,
+  "unplacedCases": 0,
+  "unplacedLines": 0,
+  "cubePalletsForUnplaced": 0
+ },
+ "truck": {
+  "positionsPerTruck": 32,
+  "layout": {
+   "positions": 32,
+   "alongL": 16,
+   "alongW": 2,
+   "turned": true
+  },
+  "pallets": 5,
+  "cargoKg": 1116,
+  "tareKg": 100,
+  "grossKg": 1216,
+  "payloadKg": 20000,
+  "warnings": [],
+  "trucks": 1,
+  "lowerBound": 1,
+  "limit": "positions",
+  "perTruck": [
+   {
+    "truck": 1,
+    "pallets": 5,
+    "weightKg": 1216,
+    "positionFillPct": 15.6,
+    "weightFillPct": 6.1
+   }
+  ]
+ },
+ "suggestFill": 0.61,
+ "axle": {
+  "steerKg": 3050.6,
+  "driveKg": 5665.4,
+  "ok": true,
+  "warnings": [],
+  "grossKg": 8716,
+  "truck": 1
+ },
+ "csv": "order,cases,cube_pallets,layer_pallets,unplaced\nACME-1,154,2,2,0\nACME-2,200,2,2,0\nACME-3,12,1,1,0\n"
+}

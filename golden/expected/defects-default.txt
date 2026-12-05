@@ -1,0 +1,29 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+DEMO-1001     180     3      3         0
+DEMO-1002     400     2      2         0
+DEMO-1003      40     7      8         0
+DEMO-1004      50     2      2         0
+DEMO-1005     208     1      1         8
+DEMO-1007       5     -      0         5
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 15 pallets, layer model 16 pallets (+1, 6.7%)
+Not placed by the layer model: 13 cases in 3 line(s); the cube-only total counts them as 11 pallets
+Truck: 32 positions each, 16 pallets, 1 truck(s), gross 5802 kg
+Warning: Line 9 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: Line 10 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: Line 11 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: DEMO-1007 / DEMO-SKU-BIG: one case (2400000 cm3) is larger than the usable pallet volume.
+Warning: DEMO-1007 / DEMO-SKU-HVY: one case (1200 kg) is heavier than the pallet maximum.
+Warning: Line 14 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: DEMO-1005 / DEMO-SKU-G: one case does not fit the pallet footprint, the stack height, or the weight limit. It is not placed.
+Warning: DEMO-1007 / DEMO-SKU-BIG: one case does not fit the pallet footprint, the stack height, or the weight limit. It is not placed.
+Warning: DEMO-1007 / DEMO-SKU-HVY: one case does not fit the pallet footprint, the stack height, or the weight limit. It is not placed.
+
+First pallet layers (bottom to top):
+  DEMO-SKU-A x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-A x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-A x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-A x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-A x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-A x9 (3 x 3 grid, 25 cm)

@@ -1,0 +1,390 @@
+{
+ "cubeAll": {
+  "orders": [
+   {
+    "order": "DEMO-2001",
+    "lines": 1,
+    "cases": 10,
+    "volumeCm3": 1000000,
+    "weightKg": 10,
+    "pallets": 1,
+    "limit": "volume",
+    "volumeFillPct": 65.4,
+    "weightFillPct": 1
+   },
+   {
+    "order": "DEMO-2002",
+    "lines": 1,
+    "cases": 1,
+    "volumeCm3": 1800000,
+    "weightKg": 1000,
+    "pallets": 2,
+    "limit": "volume",
+    "volumeFillPct": 58.8,
+    "weightFillPct": 50
+   },
+   {
+    "order": "DEMO-2003",
+    "lines": 1,
+    "cases": 3,
+    "volumeCm3": 3000,
+    "weightKg": 0,
+    "pallets": 1,
+    "limit": "volume",
+    "volumeFillPct": 0.2,
+    "weightFillPct": 0
+   }
+  ],
+  "totals": {
+   "orders": 3,
+   "cases": 14,
+   "pallets": 4,
+   "volumeCm3": 2803000,
+   "weightKg": 1010,
+   "volumeFillPct": 45.8,
+   "weightFillPct": 25.3,
+   "pooledPallets": 2,
+   "skippedLines": 0
+  },
+  "warnings": [
+   {
+    "type": "oversize-volume",
+    "line": 2,
+    "label": "DEMO-2002 / DEMO-SKU-R",
+    "caseVolumeCm3": 1800000,
+    "message": "DEMO-2002 / DEMO-SKU-R: one case (1800000 cm3) is larger than the usable pallet volume."
+   }
+  ]
+ },
+ "cube": {
+  "orders": [
+   {
+    "order": "DEMO-2001",
+    "lines": 1,
+    "cases": 10,
+    "volumeCm3": 1000000,
+    "weightKg": 10,
+    "pallets": 1,
+    "limit": "volume",
+    "volumeFillPct": 65.4,
+    "weightFillPct": 1
+   },
+   {
+    "order": "DEMO-2002",
+    "lines": 1,
+    "cases": 1,
+    "volumeCm3": 1800000,
+    "weightKg": 1000,
+    "pallets": 2,
+    "limit": "volume",
+    "volumeFillPct": 58.8,
+    "weightFillPct": 50
+   },
+   {
+    "order": "DEMO-2003",
+    "lines": 1,
+    "cases": 3,
+    "volumeCm3": 3000,
+    "weightKg": 0,
+    "pallets": 1,
+    "limit": "volume",
+    "volumeFillPct": 0.2,
+    "weightFillPct": 0
+   }
+  ],
+  "totals": {
+   "orders": 3,
+   "cases": 14,
+   "pallets": 4,
+   "volumeCm3": 2803000,
+   "weightKg": 1010,
+   "volumeFillPct": 45.8,
+   "weightFillPct": 25.3,
+   "pooledPallets": 2,
+   "skippedLines": 0
+  },
+  "warnings": [
+   {
+    "type": "oversize-volume",
+    "line": 2,
+    "label": "DEMO-2002 / DEMO-SKU-R",
+    "caseVolumeCm3": 1800000,
+    "message": "DEMO-2002 / DEMO-SKU-R: one case (1800000 cm3) is larger than the usable pallet volume."
+   }
+  ]
+ },
+ "stack": {
+  "pallets": [
+   {
+    "id": "P1",
+    "layers": [
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     },
+     {
+      "order": "DEMO-2001",
+      "item": "DEMO-SKU-Q, quoted",
+      "cases": 1,
+      "heightCm": 10,
+      "weightKg": 1,
+      "caseL": 100,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 100000
+     }
+    ],
+    "orders": [
+     "DEMO-2001"
+    ],
+    "cases": 10,
+    "heightCm": 100,
+    "weightKg": 10
+   },
+   {
+    "id": "P2",
+    "layers": [
+     {
+      "order": "DEMO-2002",
+      "item": "DEMO-SKU-R",
+      "cases": 1,
+      "heightCm": 150,
+      "weightKg": 1000,
+      "caseL": 120,
+      "caseW": 100,
+      "alongL": 1,
+      "alongW": 1,
+      "volumeCm3": 1800000
+     }
+    ],
+    "orders": [
+     "DEMO-2002"
+    ],
+    "cases": 1,
+    "heightCm": 150,
+    "weightKg": 1000
+   },
+   {
+    "id": "P3",
+    "layers": [
+     {
+      "order": "DEMO-2003",
+      "item": "line 3",
+      "cases": 3,
+      "heightCm": 10,
+      "weightKg": 0,
+      "caseL": 10,
+      "caseW": 10,
+      "alongL": 12,
+      "alongW": 10,
+      "volumeCm3": 3000
+     }
+    ],
+    "orders": [
+     "DEMO-2003"
+    ],
+    "cases": 3,
+    "heightCm": 10,
+    "weightKg": 0
+   }
+  ],
+  "orders": [
+   {
+    "order": "DEMO-2001",
+    "lines": 1,
+    "cases": 10,
+    "weightKg": 10,
+    "unplacedCases": 0,
+    "pallets": 1
+   },
+   {
+    "order": "DEMO-2002",
+    "lines": 1,
+    "cases": 1,
+    "weightKg": 1000,
+    "unplacedCases": 0,
+    "pallets": 1
+   },
+   {
+    "order": "DEMO-2003",
+    "lines": 1,
+    "cases": 3,
+    "weightKg": 0,
+    "unplacedCases": 0,
+    "pallets": 1
+   }
+  ],
+  "totals": {
+   "orders": 3,
+   "pallets": 3,
+   "cases": 14,
+   "placedCases": 14,
+   "unplacedCases": 0,
+   "weightKg": 1010,
+   "heightFillPct": 57.8,
+   "weightFillPct": 33.7,
+   "skippedLines": 0,
+   "consolidated": false
+  },
+  "warnings": [],
+  "unplacedLines": [],
+  "limits": {
+   "palletLengthCm": 120,
+   "palletWidthCm": 100,
+   "maxHeightCm": 150,
+   "maxWeightKg": 1000,
+   "orientation": "upright"
+  }
+ },
+ "compare": {
+  "cubePallets": 4,
+  "layerPallets": 3,
+  "difference": -1,
+  "differencePct": -25,
+  "unplacedCases": 0,
+  "unplacedLines": 0,
+  "cubePalletsForUnplaced": 0
+ },
+ "truck": {
+  "positionsPerTruck": 32,
+  "layout": {
+   "positions": 32,
+   "alongL": 16,
+   "alongW": 2,
+   "turned": true
+  },
+  "pallets": 3,
+  "cargoKg": 1010,
+  "tareKg": 60,
+  "grossKg": 1070,
+  "payloadKg": 20000,
+  "warnings": [],
+  "trucks": 1,
+  "lowerBound": 1,
+  "limit": "positions",
+  "perTruck": [
+   {
+    "truck": 1,
+    "pallets": 3,
+    "weightKg": 1070,
+    "positionFillPct": 9.4,
+    "weightFillPct": 5.4
+   }
+  ]
+ },
+ "suggestFill": 0.52,
+ "axle": {
+  "steerKg": 2999.5,
+  "driveKg": 5570.5,
+  "ok": true,
+  "warnings": [],
+  "grossKg": 8570,
+  "truck": 1
+ },
+ "csv": "order,cases,cube_pallets,layer_pallets,unplaced\nDEMO-2001,10,1,1,0\nDEMO-2002,1,2,1,0\nDEMO-2003,3,1,1,0\n"
+}

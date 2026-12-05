@@ -1,0 +1,4 @@
+order,item,qty,length_cm,width_cm,height_cm,weight_kg
+DEMO-4001,DEMO-SKU-P1,20,40,30,25,5
+DEMO-4001,DEMO-SKU-P2,33,35,25,30,4
+DEMO-4002,DEMO-SKU-P3,50,50,30,20,6

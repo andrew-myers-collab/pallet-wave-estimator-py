@@ -1,0 +1,31 @@
+Orientation: any, consolidation: on
+Order       Cases  Cube  Layer  Unplaced
+DEMO-1001     180     3      3         0
+DEMO-1002     400     2      3         0
+DEMO-1003      40     7      7         0
+DEMO-1004      50     2      2         0
+DEMO-1005     208     8     10         0
+DEMO-1007       5     -      0         5
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 20 pallets, layer model 22 pallets (+2, 10%)
+Not placed by the layer model: 5 cases in 2 line(s); the cube-only total counts them as 3 pallets
+Truck: 32 positions each, 22 pallets, 1 truck(s), gross 6402 kg
+Truck stacking (inner height 250 cm): columns 21, stackedPairs 1
+Suggested fill factor (placed case volume / pallet volume): 0.75 (the cube-only default is 0.85)
+Axle load (simple split, heaviest truck): steer 4865.7 kg, drive 9036.3 kg, ok
+Warning: Line 9 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: Line 10 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: Line 11 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: DEMO-1007 / DEMO-SKU-BIG: one case (2400000 cm3) is larger than the usable pallet volume.
+Warning: DEMO-1007 / DEMO-SKU-HVY: one case (1200 kg) is heavier than the pallet maximum.
+Warning: Line 14 skipped: needs order, quantity > 0, positive dimensions, weight >= 0.
+Warning: DEMO-1007 / DEMO-SKU-BIG: one case does not fit the pallet footprint, the stack height, or the weight limit. It is not placed.
+Warning: DEMO-1007 / DEMO-SKU-HVY: one case does not fit the pallet footprint, the stack height, or the weight limit. It is not placed.
+
+First pallet layers (bottom to top):
+  DEMO-SKU-A x10 (pinwheel, 25 cm)
+  DEMO-SKU-A x10 (pinwheel, 25 cm)
+  DEMO-SKU-A x10 (pinwheel, 25 cm)
+  DEMO-SKU-A x10 (pinwheel, 25 cm)
+  DEMO-SKU-A x10 (pinwheel, 25 cm)
+  DEMO-SKU-A x10 (pinwheel, 25 cm)

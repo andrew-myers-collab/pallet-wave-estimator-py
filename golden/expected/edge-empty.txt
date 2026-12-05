@@ -1,0 +1,9 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 0 pallets, layer model 0 pallets (+0, 0%)
+Not placed by the layer model: 0 cases in 0 line(s); the cube-only total counts them as 0 pallets
+Truck: 32 positions each, 0 pallets, 0 truck(s), gross 0 kg
+Suggested fill factor (placed case volume / pallet volume): null (the cube-only default is 0.85)
+
+First pallet layers (bottom to top):

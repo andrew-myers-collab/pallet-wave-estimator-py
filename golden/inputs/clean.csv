@@ -1,0 +1,5 @@
+order,item,qty,length_cm,width_cm,height_cm,weight_kg
+ACME-1,CLN-A,54,40,30,25,5
+ACME-1,CLN-B,100,25,20,15,1.5
+ACME-2,CLN-C,200,30,20,20,3
+ACME-3,CLN-D,12,50,40,30,8

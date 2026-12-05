@@ -1,0 +1,88 @@
+{
+ "cubeAll": {
+  "orders": [],
+  "totals": {
+   "orders": 0,
+   "cases": 0,
+   "pallets": 0,
+   "volumeCm3": 0,
+   "weightKg": 0,
+   "volumeFillPct": 0,
+   "weightFillPct": 0,
+   "pooledPallets": 0,
+   "skippedLines": 0
+  },
+  "warnings": []
+ },
+ "cube": {
+  "orders": [],
+  "totals": {
+   "orders": 0,
+   "cases": 0,
+   "pallets": 0,
+   "volumeCm3": 0,
+   "weightKg": 0,
+   "volumeFillPct": 0,
+   "weightFillPct": 0,
+   "pooledPallets": 0,
+   "skippedLines": 0
+  },
+  "warnings": []
+ },
+ "stack": {
+  "pallets": [],
+  "orders": [],
+  "totals": {
+   "orders": 0,
+   "pallets": 0,
+   "cases": 0,
+   "placedCases": 0,
+   "unplacedCases": 0,
+   "weightKg": 0,
+   "heightFillPct": 0,
+   "weightFillPct": 0,
+   "skippedLines": 0,
+   "consolidated": false
+  },
+  "warnings": [],
+  "unplacedLines": [],
+  "limits": {
+   "palletLengthCm": 120,
+   "palletWidthCm": 100,
+   "maxHeightCm": 150,
+   "maxWeightKg": 1000,
+   "orientation": "upright"
+  }
+ },
+ "compare": {
+  "cubePallets": 0,
+  "layerPallets": 0,
+  "difference": 0,
+  "differencePct": 0,
+  "unplacedCases": 0,
+  "unplacedLines": 0,
+  "cubePalletsForUnplaced": 0
+ },
+ "truck": {
+  "positionsPerTruck": 32,
+  "layout": {
+   "positions": 32,
+   "alongL": 16,
+   "alongW": 2,
+   "turned": true
+  },
+  "pallets": 0,
+  "cargoKg": 0,
+  "tareKg": 0,
+  "grossKg": 0,
+  "payloadKg": 20000,
+  "warnings": [],
+  "trucks": 0,
+  "lowerBound": 0,
+  "limit": "positions",
+  "perTruck": []
+ },
+ "suggestFill": null,
+ "axle": null,
+ "csv": "order,cases,cube_pallets,layer_pallets,unplaced\n"
+}

@@ -1,0 +1,17 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+ACME-1        154     2      2         0
+ACME-2        200     2      2         0
+ACME-3         12     1      1         0
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 5 pallets, layer model 5 pallets (+0, 0%)
+Not placed by the layer model: 0 cases in 0 line(s); the cube-only total counts them as 0 pallets
+Truck: 32 positions each, 5 pallets, 1 truck(s), gross 1216 kg
+
+First pallet layers (bottom to top):
+  CLN-A x9 (3 x 3 grid, 25 cm)
+  CLN-A x9 (3 x 3 grid, 25 cm)
+  CLN-A x9 (3 x 3 grid, 25 cm)
+  CLN-A x9 (3 x 3 grid, 25 cm)
+  CLN-A x9 (3 x 3 grid, 25 cm)
+  CLN-A x9 (3 x 3 grid, 25 cm)

@@ -1,0 +1,178 @@
+[
+ {
+  "name": "sample-default",
+  "input": "sample.csv",
+  "args": [],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-consolidate",
+  "input": "sample.csv",
+  "args": [
+   "--consolidate"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-any",
+  "input": "sample.csv",
+  "args": [
+   "--any"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-mix",
+  "input": "sample.csv",
+  "args": [
+   "--mix"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-pinwheel",
+  "input": "sample.csv",
+  "args": [
+   "--pinwheel"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-refine",
+  "input": "sample.csv",
+  "args": [
+   "--refine"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-suggest-fill",
+  "input": "sample.csv",
+  "args": [
+   "--suggest-fill"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-truck-height",
+  "input": "sample.csv",
+  "args": [
+   "--truck-height",
+   "250"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-axle",
+  "input": "sample.csv",
+  "args": [
+   "--axle"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "sample-csv",
+  "input": "sample.csv",
+  "args": [
+   "--csv"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "clean-default",
+  "input": "clean.csv",
+  "args": [],
+  "exit_code": 0
+ },
+ {
+  "name": "defects-default",
+  "input": "defects.csv",
+  "args": [],
+  "exit_code": 0
+ },
+ {
+  "name": "defects-all",
+  "input": "defects.csv",
+  "args": [
+   "--consolidate",
+   "--any",
+   "--mix",
+   "--pinwheel",
+   "--refine",
+   "--suggest-fill",
+   "--truck-height",
+   "250",
+   "--axle"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "edge-empty",
+  "input": "edge-empty.csv",
+  "args": [
+   "--suggest-fill",
+   "--axle"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "edge-exact",
+  "input": "edge-exact.csv",
+  "args": [
+   "--suggest-fill"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "mix-mix",
+  "input": "mix.csv",
+  "args": [
+   "--mix"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "mix-consolidate-mix",
+  "input": "mix.csv",
+  "args": [
+   "--consolidate",
+   "--mix"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "pinwheel-pinwheel",
+  "input": "pinwheel.csv",
+  "args": [
+   "--pinwheel"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "refine-refine",
+  "input": "refine.csv",
+  "args": [
+   "--refine"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "refine-consolidate-refine",
+  "input": "refine.csv",
+  "args": [
+   "--consolidate",
+   "--refine"
+  ],
+  "exit_code": 0
+ },
+ {
+  "name": "heavy-axle",
+  "input": "heavy.csv",
+  "args": [
+   "--axle",
+   "--truck-height",
+   "250"
+  ],
+  "exit_code": 0
+ }
+]

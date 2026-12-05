@@ -1,0 +1,13 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+DEMO-3001       9     1      1         0
+DEMO-3002      69     1      1         0
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 2 pallets, layer model 2 pallets (+0, 0%)
+Not placed by the layer model: 0 cases in 0 line(s); the cube-only total counts them as 0 pallets
+Truck: 32 positions each, 2 pallets, 1 truck(s), gross 136 kg
+Warning: Two partial layers share one layer: DEMO-SKU-M1 + DEMO-SKU-M2 (9 cases).
+Warning: Two partial layers share one layer: DEMO-SKU-M3 + DEMO-SKU-M4 (9 cases).
+
+First pallet layers (bottom to top):
+  DEMO-SKU-M1 + DEMO-SKU-M2 x9 (3 x 3 grid, 25.5 cm)

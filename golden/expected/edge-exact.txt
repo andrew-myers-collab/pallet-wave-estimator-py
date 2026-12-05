@@ -1,0 +1,23 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+DEMO-2001      10     1      1         0
+DEMO-2002       1     2      1         0
+DEMO-2003       3     1      1         0
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 4 pallets, layer model 3 pallets (-1, -25%)
+Not placed by the layer model: 0 cases in 0 line(s); the cube-only total counts them as 0 pallets
+Truck: 32 positions each, 3 pallets, 1 truck(s), gross 1070 kg
+Suggested fill factor (placed case volume / pallet volume): 0.52 (the cube-only default is 0.85)
+Warning: DEMO-2002 / DEMO-SKU-R: one case (1800000 cm3) is larger than the usable pallet volume.
+
+First pallet layers (bottom to top):
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)
+  DEMO-SKU-Q, quoted x1 (1 x 1 grid, 10 cm)

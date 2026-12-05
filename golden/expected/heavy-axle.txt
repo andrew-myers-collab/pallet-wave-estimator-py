@@ -1,0 +1,17 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+DEMO-6001     500    20     20         0
+DEMO-6002     300    12     12         0
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 32 pallets, layer model 32 pallets (+0, 0%)
+Not placed by the layer model: 0 cases in 0 line(s); the cube-only total counts them as 0 pallets
+Truck: 32 positions each, 32 pallets, 2 truck(s), gross 32640 kg
+Truck stacking (inner height 250 cm): columns 32, stackedPairs 0
+Axle load (simple split, heaviest truck): steer 9408 kg, drive 17472 kg, over a limit
+Warning: Steer axle load 9408 kg is above the maximum of 7000 kg.
+Warning: Drive axle load 17472 kg is above the maximum of 11500 kg.
+
+First pallet layers (bottom to top):
+  DEMO-SKU-H1 x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-H1 x9 (3 x 3 grid, 25 cm)
+  DEMO-SKU-H1 x7 (3 x 3 grid, 25 cm)

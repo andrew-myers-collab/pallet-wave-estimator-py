@@ -1,0 +1,15 @@
+Orientation: upright, consolidation: off
+Order       Cases  Cube  Layer  Unplaced
+DEMO-4001      53     1      1         0
+DEMO-4002      50     1      1         0
+Usable volume 1530000 cm3 (footprint x height x fill 0.85)
+Like for like (placed cases): cube-only 2 pallets, layer model 2 pallets (+0, 0%)
+Not placed by the layer model: 0 cases in 0 line(s); the cube-only total counts them as 0 pallets
+Truck: 32 positions each, 2 pallets, 1 truck(s), gross 572 kg
+
+First pallet layers (bottom to top):
+  DEMO-SKU-P2 x13 (pinwheel, 30 cm)
+  DEMO-SKU-P2 x13 (pinwheel, 30 cm)
+  DEMO-SKU-P1 x10 (pinwheel, 25 cm)
+  DEMO-SKU-P1 x10 (pinwheel, 25 cm)
+  DEMO-SKU-P2 x7 (pinwheel, 30 cm)

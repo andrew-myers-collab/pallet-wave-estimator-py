@@ -1,0 +1,1690 @@
+{
+ "cubeAll": {
+  "orders": [
+   {
+    "order": "DEMO-6001",
+    "lines": 1,
+    "cases": 500,
+    "volumeCm3": 15000000,
+    "weightKg": 20000,
+    "pallets": 20,
+    "limit": "weight",
+    "volumeFillPct": 49,
+    "weightFillPct": 100
+   },
+   {
+    "order": "DEMO-6002",
+    "lines": 1,
+    "cases": 300,
+    "volumeCm3": 9000000,
+    "weightKg": 12000,
+    "pallets": 12,
+    "limit": "weight",
+    "volumeFillPct": 49,
+    "weightFillPct": 100
+   }
+  ],
+  "totals": {
+   "orders": 2,
+   "cases": 800,
+   "pallets": 32,
+   "volumeCm3": 24000000,
+   "weightKg": 32000,
+   "volumeFillPct": 49,
+   "weightFillPct": 100,
+   "pooledPallets": 32,
+   "skippedLines": 0
+  },
+  "warnings": []
+ },
+ "cube": {
+  "orders": [
+   {
+    "order": "DEMO-6001",
+    "lines": 1,
+    "cases": 500,
+    "volumeCm3": 15000000,
+    "weightKg": 20000,
+    "pallets": 20,
+    "limit": "weight",
+    "volumeFillPct": 49,
+    "weightFillPct": 100
+   },
+   {
+    "order": "DEMO-6002",
+    "lines": 1,
+    "cases": 300,
+    "volumeCm3": 9000000,
+    "weightKg": 12000,
+    "pallets": 12,
+    "limit": "weight",
+    "volumeFillPct": 49,
+    "weightFillPct": 100
+   }
+  ],
+  "totals": {
+   "orders": 2,
+   "cases": 800,
+   "pallets": 32,
+   "volumeCm3": 24000000,
+   "weightKg": 32000,
+   "volumeFillPct": 49,
+   "weightFillPct": 100,
+   "pooledPallets": 32,
+   "skippedLines": 0
+  },
+  "warnings": []
+ },
+ "stack": {
+  "pallets": [
+   {
+    "id": "P1",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P2",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P3",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P4",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P5",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P6",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P7",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P8",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P9",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P10",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P11",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P12",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P13",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P14",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P15",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P16",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P17",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P18",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P19",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P20",
+    "layers": [
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6001",
+      "item": "DEMO-SKU-H1",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6001"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P21",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P22",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P23",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P24",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P25",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P26",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P27",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P28",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P29",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P30",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P31",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   },
+   {
+    "id": "P32",
+    "layers": [
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 9,
+      "heightCm": 25,
+      "weightKg": 360,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 270000
+     },
+     {
+      "order": "DEMO-6002",
+      "item": "DEMO-SKU-H2",
+      "cases": 7,
+      "heightCm": 25,
+      "weightKg": 280,
+      "caseL": 40,
+      "caseW": 30,
+      "alongL": 3,
+      "alongW": 3,
+      "volumeCm3": 210000
+     }
+    ],
+    "orders": [
+     "DEMO-6002"
+    ],
+    "cases": 25,
+    "heightCm": 75,
+    "weightKg": 1000
+   }
+  ],
+  "orders": [
+   {
+    "order": "DEMO-6001",
+    "lines": 1,
+    "cases": 500,
+    "weightKg": 20000,
+    "unplacedCases": 0,
+    "pallets": 20
+   },
+   {
+    "order": "DEMO-6002",
+    "lines": 1,
+    "cases": 300,
+    "weightKg": 12000,
+    "unplacedCases": 0,
+    "pallets": 12
+   }
+  ],
+  "totals": {
+   "orders": 2,
+   "pallets": 32,
+   "cases": 800,
+   "placedCases": 800,
+   "unplacedCases": 0,
+   "weightKg": 32000,
+   "heightFillPct": 50,
+   "weightFillPct": 100,
+   "skippedLines": 0,
+   "consolidated": false
+  },
+  "warnings": [],
+  "unplacedLines": [],
+  "limits": {
+   "palletLengthCm": 120,
+   "palletWidthCm": 100,
+   "maxHeightCm": 150,
+   "maxWeightKg": 1000,
+   "orientation": "upright"
+  }
+ },
+ "compare": {
+  "cubePallets": 32,
+  "layerPallets": 32,
+  "difference": 0,
+  "differencePct": 0,
+  "unplacedCases": 0,
+  "unplacedLines": 0,
+  "cubePalletsForUnplaced": 0
+ },
+ "truck": {
+  "positionsPerTruck": 32,
+  "layout": {
+   "positions": 32,
+   "alongL": 16,
+   "alongW": 2,
+   "turned": true
+  },
+  "pallets": 32,
+  "cargoKg": 32000,
+  "tareKg": 640,
+  "grossKg": 32640,
+  "payloadKg": 20000,
+  "warnings": [],
+  "columns": 32,
+  "stackedPairs": 0,
+  "stackedPositions": 0,
+  "trucks": 2,
+  "lowerBound": 2,
+  "limit": "weight",
+  "perTruck": [
+   {
+    "truck": 1,
+    "pallets": 19,
+    "weightKg": 19380,
+    "positionFillPct": 59.4,
+    "weightFillPct": 96.9
+   },
+   {
+    "truck": 2,
+    "pallets": 13,
+    "weightKg": 13260,
+    "positionFillPct": 40.6,
+    "weightFillPct": 66.3
+   }
+  ]
+ },
+ "suggestFill": 0.42,
+ "axle": {
+  "steerKg": 9408,
+  "driveKg": 17472,
+  "ok": false,
+  "warnings": [
+   {
+    "type": "steer-axle",
+    "message": "Steer axle load 9408 kg is above the maximum of 7000 kg."
+   },
+   {
+    "type": "drive-axle",
+    "message": "Drive axle load 17472 kg is above the maximum of 11500 kg."
+   }
+  ],
+  "grossKg": 26880,
+  "truck": 1
+ },
+ "csv": "order,cases,cube_pallets,layer_pallets,unplaced\nDEMO-6001,500,20,20,0\nDEMO-6002,300,12,12,0\n"
+}
